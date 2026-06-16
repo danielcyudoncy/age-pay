@@ -41,3 +41,40 @@ example
 # generated native folders
 /ios
 /android
+
+# Sensitive files and credentials
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Firebase & Google service account keys
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+serviceAccount*.json
+*service-account*.json
+*-key.json
+*-credentials.json
+
+# Firebase CLI and emulator state
+.firebase/
+firebase-debug.log
+
+# Expo credentials
+.expo-credentials.json
+expo-credentials.json
+credentials.json
+
+# Keystores and signing files
+*.keystore
+debug.keystore
+
+# npm auth tokens
+.npmrc
+
+# Editor/OS sensitive
+.vscode/*settings.json
+.idea/
+
